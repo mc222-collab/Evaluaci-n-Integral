@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechNova | Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">TechNova</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 pt-5">
+
+        <h1 class="text-center my-4">Contáctanos</h1>
+        <p class="text-center mb-4">
+            Estamos aquí para ayudarte. Rellena el formulario o revisa nuestros datos de contacto.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <div class="seccion-info">
+                    <h4 class="mb-3">Envíanos un mensaje</h4>
+
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Correo</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Mensaje</label>
+                            <textarea class="form-control" rows="4"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-success" type="button" id="btnEnviar" data-bs-toggle="popover" title="Enviado" data-bs-content="Tu mensaje ha sido enviado exitosamente.">
+                                Enviar mensaje
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="seccion-info">
+                    <h4 class="mb-3">Información de contacto</h4>
+
+                    <p><i class="bi bi-envelope-fill text-primary"></i> soporte@technova.com</p>
+                    <p><i class="bi bi-telephone-fill text-primary"></i> 987 654 321</p>
+                    <p><i class="bi bi-geo-alt-fill text-primary"></i> Lima, Perú</p>
+
+                    <h5 class="mt-4">Horarios de atención</h5>
+                    <ul>
+                        <li>Lunes a Viernes: 9am – 7pm</li>
+                        <li>Sábados: 9am – 1pm</li>
+                    </ul>
+
+                    <h5 class="mt-4">Ubicación</h5>
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://maps.google.com/maps?q=lima%20peru&t=&z=13&ie=UTF8&iwloc=&output=embed" style="border:0;" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-5">
+            <h3 class="text-center mb-3">Departamentos</h3>
+            <table class="table table-bordered table-striped">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Área</th>
+                        <th>Correo</th>
+                        <th>Teléfono</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Soporte</td>
+                        <td>soporte@technova.com</td>
+                        <td>987 654 321</td>
+                    </tr>
+                    <tr>
+                        <td>Ventas</td>
+                        <td>ventas@technova.com</td>
+                        <td>912 345 678</td>
+                    </tr>
+                    <tr>
+                        <td>Administración</td>
+                        <td>admin@technova.com</td>
+                        <td>955 111 442</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3">
+        © 2025 TechNova.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(function(el){
+            new bootstrap.Popover(el);
+        });
+    </script>
+
+</body>
+</html>
